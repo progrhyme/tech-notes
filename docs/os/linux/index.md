@@ -109,6 +109,41 @@ See Also:
 
 - [Linuxのファイル・ディレクトリ作成した時のパーミッション (umask) - Qiita](https://qiita.com/yuki2006/items/3774bf765eb5ef7deabc)
 
+### XDG Base Directory
+
+[XDG Base Directory Specification](https://specifications.freedesktop.org/basedir/latest/) は、ユーザーごとのデータ、設定、キャッシュなどの置き場所を定めた、freedesktop.org の仕様。
+
+#### ~/.local/bin
+
+`~/.local/bin` は、ユーザー固有の実行ファイルの置き場所として、仕様(2021-05-08 公開の Version 0.8)で定められている。
+
+- ディストリビューションは、このディレクトリが `PATH` の適切な位置に含まれるようにすべき(should)、とされている。
+- このディレクトリの場所を変える環境変数は、仕様にない。
+- `$HOME` は、アーキテクチャの異なるシステムで共有されることがある。コンパイル済みのバイナリを置くと、問題になる可能性がある。
+
+Ubuntu の `bash` パッケージに含まれる [`~/.profile` の雛形](https://git.launchpad.net/ubuntu/+source/bash/plain/debian/skel.profile)は、`~/bin` と `~/.local/bin` のうち、存在するディレクトリを `PATH` の先頭に追加する(2026-12-06 時点)。該当箇所は次のとおり。
+
+```sh
+# set PATH so it includes user's private bin if it exists
+if [ -d "$HOME/bin" ] ; then
+    PATH="$HOME/bin:$PATH"
+fi
+
+# set PATH so it includes user's private bin if it exists
+if [ -d "$HOME/.local/bin" ] ; then
+    PATH="$HOME/.local/bin:$PATH"
+fi
+```
+
+- 両方のディレクトリがあるときは、`~/.local/bin` が先になる。
+- `~/.profile` は、ログインシェルとして起動した `bash` や `sh` が読み込む。ディレクトリを新しく作ったときは、ログインし直すと反映される。
+- `~/.bash_profile` か `~/.bash_login` があると、`bash` は `~/.profile` を読み込まない。
+
+参考:
+
+- [$HOME/.local/binってなんだ？ - CLOVER🍀](https://kazuhira-r.hatenablog.com/entry/2025/03/08/150158)
+- [シェルスクリプトをLinuxに正しく配置する方法 - linuxmaster.jp](https://www.linuxmaster.jp/linux_skill/2026/11/shell-script-chmod-install.html) ... この記事は、`PATH` への追加を `~/.bashrc` で設定していると説明している。上記の雛形で追加しているのは、`~/.profile` である
+
 ## セキュリティ
 ### SELinux
 
