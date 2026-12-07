@@ -5,7 +5,9 @@ description: https://brew.sh/
 
 # Homebrew
 
-かねてからmacOSでユーザーランドで動くパッケージ管理ソフトとして開発者に親しまれてきたツールだが、2019年にLinuxにも正式に対応した。
+公式サイト: https://brew.sh/
+
+Homebrew は、ユーザーランドで動くパッケージ管理ソフト。macOS の開発者に親しまれてきたが、2019年に Linux にも正式に対応した。
 
 関連ページ:
 
@@ -20,7 +22,10 @@ description: https://brew.sh/
 
 ## macOS
 
-- デフォルトで `/usr/local` にインストールされる
+デフォルトのインストール先:
+
+- Apple Silicon: `/opt/homebrew`（[Installation](https://docs.brew.sh/Installation)）
+- Intel: `/usr/local`
 
 ## Linux
 
