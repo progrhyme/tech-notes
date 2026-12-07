@@ -243,7 +243,12 @@ nav = [
         "software/pkg-man/index.md",
         { "anyenv" = "software/pkg-man/anyenv.md" },
         { "dpkg" = "software/pkg-man/dpkg.md" },
-        { "Homebrew" = "software/pkg-man/brew.md" },
+        { "Homebrew" = [
+          "software/pkg-man/brew/index.md",
+          { "Tap" = "software/pkg-man/brew/tap.md" },
+          { "Bundle" = "software/pkg-man/brew/bundle.md" },
+          { "Formula" = "software/pkg-man/brew/formula.md" },
+        ] },
         { "Snap" = "software/pkg-man/snap.md" },
       ] },
       { "静的サイトジェネレーター" = [

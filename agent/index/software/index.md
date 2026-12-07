@@ -20,7 +20,7 @@
 | `docs/software/job-man/` | [job-man.md](job-man.md) | 10 | ジョブ管理(cron、GNU make、just、Jenkins、Spinnaker) |
 | `docs/software/terminal/` | [terminal.md](terminal.md) | 3 | ターミナル(iTerm2、tmux) |
 | `docs/software/test/` | [test.md](test.md) | 2 | ソフトウェアテスト(Locust) |
-| `docs/software/pkg-man/` | [pkg-man.md](pkg-man.md) | 5 | パッケージマネージャー(anyenv、dpkg、Homebrew、Snap) |
+| `docs/software/pkg-man/` | [pkg-man.md](pkg-man.md) | 8 | パッケージマネージャー(anyenv、dpkg、Homebrew、Snap) |
 | `docs/software/static-site-generator/` | [static-site-generator.md](static-site-generator.md) | 10 | 静的サイトジェネレーター(Hugo、MkDocs、mdBook、Zensical など) |
 
 ## docs/software/ 直下のページ

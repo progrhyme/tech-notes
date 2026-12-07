@@ -11,7 +11,7 @@ BSD系のUnixを元に作られているらしい。
 
 関連ページ:
 
-- [Software > パッケージ管理 > Homebrew](../../software/pkg-man/brew.md)
+- [Software > パッケージ管理 > Homebrew](../../software/pkg-man/brew/index.md)
 
 ## ショートカットキー（Touch Bar登場前）
 

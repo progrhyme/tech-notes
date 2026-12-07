@@ -30,7 +30,7 @@ description: https://github.com/anyenv/anyenv
 
 ## Getting Started
 
-macOS の場合は、[Homebrew](brew.md) で入れられる。
+macOS の場合は、[Homebrew](brew/index.md) で入れられる。
 
 ```sh
 brew install anyenv
@@ -66,6 +66,6 @@ anyenv versions            # 導入済みの **env とそのバージョン
 ## 関連ページ
 
 - [Node.js のバージョン管理](../../program/js/node/index.md#nodejsのバージョン管理) ... nodenv
-- [Homebrew](brew.md)
+- [Homebrew](brew/index.md)
 - [2020-04-28 のメモ](../../memo/2020/20200428.md) ... macOS で anyenv 経由の nodenv を試した
 - [2020-05-10 のメモ](../../memo/2020/20200510.md#ubuntuでもanyenvを使うことにした) ... Ubuntu でも anyenv を使うことにした
