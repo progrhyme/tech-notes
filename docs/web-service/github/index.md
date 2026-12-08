@@ -59,3 +59,62 @@ URLにトークンが入っているので、上のコマンドでcloneしたリ
 
 - [Creating a personal access token - GitHub Docs](https://docs.github.com/ja/github/authenticating-to-github/creating-a-personal-access-token)
 - [【GitHub Actions】CIを使って毎日自動でGitHubに草を生やそうｗｗｗ - Qiita](https://qiita.com/ykhirao/items/65fee829ee0478187027#comments)
+
+## 検索
+
+GitHub の検索は、リポジトリ、ユーザー、コードなどを横断して探す機能。
+
+検索の場所は2通りある。
+
+- GitHub 全体: ページ上部の検索欄で「すべての GitHub を検索」を選ぶ
+- 特定のリポジトリや organization: そのページの検索欄に入力して Enter を押す
+
+検索できる対象:
+
+- リポジトリ
+- トピック
+- Issue とプルリクエスト
+- ディスカッション
+- コード
+- コミット
+- ユーザー
+- パッケージ
+- Wiki
+
+フィルター付きのクエリは、[高度な検索ページ](https://github.com/search/advanced)で組み立てることもできる。
+
+!!! note
+    2026-12-08 時点のドキュメントによると、すべてのパブリックリポジトリを対象にコードを検索するには、GitHub の個人用アカウントへのサインインが必要。
+
+参考:
+
+- [GitHubでの検索について - GitHub Docs](https://docs.github.com/ja/search-github/getting-started-with-searching-on-github/about-searching-on-github)
+
+### NOT による除外
+
+`NOT` による除外は、コード以外の検索（リポジトリ、Issue など）で使える構文。
+`NOT` の後ろに書いた語を含む結果を、検索結果から除外できる。
+
+```text
+hello NOT world
+```
+
+上の例は、「hello」を含み「world」を含まない結果にマッチする。
+
+空白を含む語は、引用符で囲む。
+
+```text
+cats NOT "hello world"
+```
+
+`NOT` が使えるのは文字列のキーワードだけで、`stars:` のような数値や、`created:` のような日付には使えない。
+
+修飾子（`qualifier:value`）を除外するときは、`NOT` ではなく、修飾子の前にハイフンを付ける。
+
+```text
+cats stars:>10 -language:javascript
+```
+
+参考:
+
+- [検索構文を理解する - GitHub Docs](https://docs.github.com/ja/search-github/getting-started-with-searching-on-github/understanding-the-search-syntax)
